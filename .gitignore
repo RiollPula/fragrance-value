@@ -1,0 +1,27 @@
+# --- Data --------------------------------------------------------------
+# Raw data is re-downloadable or re-collectable, and some sources forbid
+# redistribution. Keep data out of git; keep the code that produces it in.
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# --- R -----------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# renv writes its own renv/.gitignore that excludes renv/library etc.
+
+# --- Python ------------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Secrets / OS --------------------------------------------------------
+.env
+.Renviron
+.DS_Store
+Thumbs.db
+desktop.ini

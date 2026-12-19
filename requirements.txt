@@ -1,0 +1,9 @@
+# Python side: price collection + fragrance name matching.
+# Top-level dependencies only, pinned to exact versions so results reproduce.
+# (pip resolves the transitive deps; `pip freeze` output would bury intent.)
+# Built and tested on Python 3.11.
+
+pandas==3.1.2            # tabular wrangling, CSV in/out shared with R
+requests==2.34.2         # HTTP for price sources
+beautifulsoup4==4.15.0   # HTML parsing when a source has no API
+rapidfuzz==4.0.0         # fuzzy string matching for fragrance names
