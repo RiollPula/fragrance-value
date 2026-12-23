@@ -22,7 +22,8 @@ hype) and see whether the conclusions hold. In RStudio, open the project and run
 shiny::runApp("app")
 ```
 
-Its default settings are tested against the reports by `R/test_app.R`.
+Its default settings are tested against the reports by `R/test_app.R`. To put the app
+online, follow the steps at the top of `deploy/prepare.R`.
 
 ## Layout
 
@@ -30,6 +31,7 @@ Its default settings are tested against the reports by `R/test_app.R`.
 R/                 numbered analysis scripts, run in order (01_retail_vs_discounter.R, ...)
 python/            synthetic data and sample size check
 app/               Shiny app (app.R is the page, model.R does the calculations)
+deploy/            makes the copy of the app that goes online
 data/raw/          untouched inputs (never edited by hand, not in git)
 data/interim/      Python outputs: collected prices, name matches
 data/processed/    analysis-ready tables
