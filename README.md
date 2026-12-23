@@ -2,6 +2,8 @@
 
 **When can you trust a "dupes are better value" claim?**
 
+**[Try the live app](https://01a2a400-c409-51dd-6a5a-f7262fd11126.share.connect.posit.cloud/)**
+
 A simulation study. Every fragrance, rating and price here is **synthetic**, with
 known effects built in, so each method can be checked against the right answer.
 Results show what follows from the assumptions, not facts about real fragrances.
@@ -16,7 +18,8 @@ Results show what follows from the assumptions, not facts about real fragrances.
 ## Try the app
 
 Move the sliders to change the assumptions (discount size, number of votes, brand
-hype) and see whether the conclusions hold. In RStudio, open the project and run:
+hype) and see whether the conclusions hold. Use the [live app](https://01a2a400-c409-51dd-6a5a-f7262fd11126.share.connect.posit.cloud/),
+or run it on your own computer with R 4.5 from the project folder:
 
 ```r
 shiny::runApp("app")
