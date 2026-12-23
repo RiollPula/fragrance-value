@@ -1,0 +1,187 @@
+fragrance_id,sample,brand,name,concentration,vote_group,rating,votes,top_notes,middle_notes,base_notes,unlayered_notes,fragrantica_url,has_dupe,discounter_search,date_collected,comments,brand_type,is_synthetic
+F001,Main sample,Synthetic Brand 01,Scent 001,EDP,Most voted,3.57,4369,"cardamom, lemon","rose, cinnamon","patchouli, vanilla",,synthetic,No,Found,2026-01-15,,Designer,True
+F002,Main sample,Synthetic Brand 01,Scent 002,EDP,Middle,3.79,881,"lemon, grapefruit","geranium, rose","vetiver, amber",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F003,Main sample,Synthetic Brand 01,Scent 003,EDP,Few votes,4.04,50,"pink pepper, apple","geranium, violet","musk, cedar, oud",,synthetic,No,Found,2026-01-15,,Designer,True
+F004,Main sample,Synthetic Brand 01,Scent 004,EDP,Most voted,3.66,10486,"lemon, grapefruit","geranium, jasmine","patchouli, vetiver",,synthetic,No,None found,2026-01-15,,Designer,True
+F005,Main sample,Synthetic Brand 01,Scent 005,EDP,Middle,4.16,1033,"pink pepper, bergamot","violet, lavender","amber, vetiver",,synthetic,No,Found,2026-01-15,,Designer,True
+F006,Main sample,Synthetic Brand 02,Scent 006,EDP,Most voted,3.5,5338,"lemon, cardamom","cinnamon, rose","musk, vanilla",,synthetic,No,Found,2026-01-15,,Designer,True
+F007,Main sample,Synthetic Brand 02,Scent 007,EDT,Middle,3.76,706,"pink pepper, apple","jasmine, cinnamon","cedar, musk",,synthetic,No,None found,2026-01-15,,Designer,True
+F008,Main sample,Synthetic Brand 02,Scent 008,EDP,Few votes,3.04,113,"cardamom, bergamot","jasmine, violet","vetiver, musk",,synthetic,No,None found,2026-01-15,,Designer,True
+F009,Main sample,Synthetic Brand 02,Scent 009,Parfum/Extrait,Most voted,4.04,5391,"grapefruit, apple","lavender, geranium","patchouli, vanilla",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F010,Main sample,Synthetic Brand 02,Scent 010,EDP,Middle,4.08,731,"pink pepper, lemon","lavender, geranium","vetiver, vanilla",,synthetic,No,Found,2026-01-15,,Designer,True
+F011,Main sample,Synthetic Brand 03,Scent 011,EDT,Most voted,4.08,8003,"lemon, pink pepper","jasmine, cinnamon","musk, cedar, ambergris",,synthetic,No,Found,2026-01-15,,Designer,True
+F012,Main sample,Synthetic Brand 03,Scent 012,EDP,Middle,4.8,983,"pink pepper, apple","cinnamon, jasmine","musk, vetiver",,synthetic,No,Found,2026-01-15,,Designer,True
+F013,Main sample,Synthetic Brand 03,Scent 013,Parfum/Extrait,Few votes,4.08,97,"grapefruit, bergamot","lavender, violet","vanilla, vetiver, iris",,synthetic,No,Found,2026-01-15,,Designer,True
+F014,Main sample,Synthetic Brand 03,Scent 014,EDP,Most voted,3.62,5798,,,,"grapefruit, lemon, jasmine, rose, patchouli, amber",synthetic,No,Found,2026-01-15,,Designer,True
+F015,Main sample,Synthetic Brand 03,Scent 015,Parfum/Extrait,Middle,4.71,853,"lemon, grapefruit","violet, jasmine","patchouli, vanilla, saffron",,synthetic,No,Found,2026-01-15,,Designer,True
+F016,Main sample,Synthetic Brand 04,Scent 016,Parfum/Extrait,Most voted,3.61,4693,"pink pepper, bergamot","lavender, rose","vetiver, vanilla",,synthetic,No,Found,2026-01-15,,Designer,True
+F017,Main sample,Synthetic Brand 04,Scent 017,EDP,Middle,4.1,681,"lemon, grapefruit","lavender, jasmine","vanilla, musk, oud",,synthetic,No,Found,2026-01-15,,Designer,True
+F018,Main sample,Synthetic Brand 04,Scent 018,EDP,Few votes,4.13,125,"bergamot, grapefruit","lavender, rose","amber, musk",,synthetic,No,Found,2026-01-15,,Designer,True
+F019,Main sample,Synthetic Brand 04,Scent 019,EDT,Most voted,3.65,5695,"grapefruit, bergamot","violet, rose","cedar, vetiver",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F020,Main sample,Synthetic Brand 04,Scent 020,EDT,Middle,4.29,462,"bergamot, pink pepper","violet, geranium","amber, cedar, ambergris",,synthetic,No,Found,2026-01-15,,Designer,True
+F021,Main sample,Synthetic Brand 05,Scent 021,EDP,Most voted,3.99,4957,"cardamom, bergamot","violet, lavender","vetiver, cedar",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F022,Main sample,Synthetic Brand 05,Scent 022,EDP,Middle,4.07,1040,"apple, pink pepper","geranium, jasmine","vanilla, vetiver",,synthetic,No,Found,2026-01-15,,Designer,True
+F023,Main sample,Synthetic Brand 05,Scent 023,EDT,Few votes,3.73,91,"lemon, pink pepper","lavender, geranium","cedar, patchouli",,synthetic,No,None found,2026-01-15,,Designer,True
+F024,Main sample,Synthetic Brand 05,Scent 024,EDT,Most voted,4.28,5653,"lemon, grapefruit","lavender, jasmine","vetiver, musk",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F025,Main sample,Synthetic Brand 05,Scent 025,EDT,Middle,3.63,1034,"apple, bergamot","cinnamon, geranium","patchouli, vetiver",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F026,Main sample,Synthetic Brand 06,Scent 026,EDP,Most voted,3.36,12449,"cardamom, bergamot","lavender, geranium","musk, vetiver",,synthetic,No,Found,2026-01-15,,Designer,True
+F027,Main sample,Synthetic Brand 06,Scent 027,Parfum/Extrait,Middle,4.28,601,"grapefruit, bergamot","rose, lavender","patchouli, vanilla",,synthetic,No,Found,2026-01-15,,Designer,True
+F028,Main sample,Synthetic Brand 06,Scent 028,EDP,Few votes,3.76,171,"apple, lemon","violet, cinnamon","musk, vanilla",,synthetic,No,Found,2026-01-15,,Designer,True
+F029,Main sample,Synthetic Brand 06,Scent 029,EDP,Most voted,3.9,3668,"grapefruit, bergamot","lavender, rose","amber, cedar, oud",,synthetic,No,Found,2026-01-15,,Designer,True
+F030,Main sample,Synthetic Brand 06,Scent 030,EDT,Middle,4.54,858,"bergamot, lemon","lavender, cinnamon","amber, cedar, iris",,synthetic,No,Found,2026-01-15,,Designer,True
+F031,Main sample,Synthetic Brand 07,Scent 031,EDP,Most voted,4.23,3758,"cardamom, grapefruit","cinnamon, lavender","cedar, patchouli",,synthetic,No,Found,2026-01-15,,Designer,True
+F032,Main sample,Synthetic Brand 07,Scent 032,Parfum/Extrait,Middle,4.1,1374,"cardamom, pink pepper","violet, rose","vetiver, patchouli",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F033,Main sample,Synthetic Brand 07,Scent 033,EDP,Few votes,4.26,140,"lemon, cardamom","geranium, jasmine","cedar, musk",,synthetic,No,Found,2026-01-15,,Designer,True
+F034,Main sample,Synthetic Brand 07,Scent 034,EDP,Most voted,3.67,9458,"grapefruit, cardamom","lavender, rose","vanilla, patchouli",,synthetic,No,Found,2026-01-15,,Designer,True
+F035,Main sample,Synthetic Brand 07,Scent 035,Parfum/Extrait,Middle,4.07,561,"pink pepper, cardamom","jasmine, lavender","amber, vetiver, ambergris",,synthetic,No,Found,2026-01-15,,Designer,True
+F036,Main sample,Synthetic Brand 08,Scent 036,EDT,Most voted,4.23,7890,"lemon, bergamot","violet, lavender","vetiver, patchouli",,synthetic,No,Found,2026-01-15,,Designer,True
+F037,Main sample,Synthetic Brand 08,Scent 037,Parfum/Extrait,Middle,4.16,650,"pink pepper, cardamom","jasmine, rose","musk, patchouli",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F038,Main sample,Synthetic Brand 08,Scent 038,Parfum/Extrait,Few votes,3.77,83,"lemon, cardamom","jasmine, rose","cedar, vanilla, saffron",,synthetic,No,Found,2026-01-15,,Designer,True
+F039,Main sample,Synthetic Brand 08,Scent 039,Parfum/Extrait,Most voted,2.77,7348,"pink pepper, cardamom","lavender, jasmine","vanilla, musk",,synthetic,No,Found,2026-01-15,,Designer,True
+F040,Main sample,Synthetic Brand 08,Scent 040,Parfum/Extrait,Middle,3.97,1136,,,,"apple, grapefruit, rose, violet, musk, patchouli",synthetic,No,Found,2026-01-15,,Designer,True
+F041,Main sample,Synthetic Brand 09,Scent 041,EDP,Most voted,3.93,6511,,,,"lemon, bergamot, violet, lavender, cedar, vanilla",synthetic,Yes,Found,2026-01-15,,Designer,True
+F042,Main sample,Synthetic Brand 09,Scent 042,EDP,Middle,3.8,622,"lemon, grapefruit","cinnamon, rose","amber, cedar",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F043,Main sample,Synthetic Brand 09,Scent 043,EDP,Few votes,4.19,72,"apple, cardamom","jasmine, lavender","vanilla, cedar",,synthetic,No,Found,2026-01-15,,Designer,True
+F044,Main sample,Synthetic Brand 09,Scent 044,EDT,Most voted,3.98,10692,"bergamot, apple","cinnamon, lavender","vanilla, amber, ambergris",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F045,Main sample,Synthetic Brand 09,Scent 045,Parfum/Extrait,Middle,3.95,1015,"lemon, apple","cinnamon, rose","cedar, vetiver",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F046,Main sample,Synthetic Brand 10,Scent 046,EDT,Most voted,3.45,8002,"lemon, bergamot","jasmine, violet","patchouli, cedar",,synthetic,No,Found,2026-01-15,,Designer,True
+F047,Main sample,Synthetic Brand 10,Scent 047,EDT,Middle,3.48,1916,"bergamot, pink pepper","violet, geranium","musk, amber",,synthetic,No,Found,2026-01-15,,Designer,True
+F048,Main sample,Synthetic Brand 10,Scent 048,Parfum/Extrait,Few votes,3.99,72,"apple, cardamom","jasmine, cinnamon","musk, vetiver",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F049,Main sample,Synthetic Brand 10,Scent 049,Parfum/Extrait,Most voted,3.9,16702,"bergamot, pink pepper","violet, jasmine","vanilla, amber",,synthetic,No,Found,2026-01-15,,Designer,True
+F050,Main sample,Synthetic Brand 10,Scent 050,EDT,Middle,3.96,2821,"grapefruit, bergamot","geranium, violet","vanilla, vetiver, iris",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F051,Main sample,Synthetic Brand 11,Scent 051,Parfum/Extrait,Most voted,3.94,11463,,,,"apple, pink pepper, violet, cinnamon, vetiver, vanilla",synthetic,Yes,Found,2026-01-15,,Designer,True
+F052,Main sample,Synthetic Brand 11,Scent 052,EDP,Middle,4.07,1114,"lemon, grapefruit","cinnamon, lavender","amber, vetiver",,synthetic,No,Found,2026-01-15,,Designer,True
+F053,Main sample,Synthetic Brand 11,Scent 053,EDP,Few votes,4.12,77,"lemon, grapefruit","jasmine, cinnamon","amber, vetiver",,synthetic,No,Found,2026-01-15,,Designer,True
+F054,Main sample,Synthetic Brand 11,Scent 054,EDP,Most voted,3.96,8931,,,,"lemon, bergamot, rose, violet, amber, vetiver",synthetic,No,Found,2026-01-15,,Designer,True
+F055,Main sample,Synthetic Brand 11,Scent 055,EDP,Middle,4.02,670,"apple, cardamom","violet, rose","cedar, amber",,synthetic,No,Found,2026-01-15,,Designer,True
+F056,Main sample,Synthetic Brand 12,Scent 056,EDT,Most voted,4.21,5948,"pink pepper, lemon","rose, lavender","vetiver, cedar",,synthetic,No,None found,2026-01-15,,Designer,True
+F057,Main sample,Synthetic Brand 12,Scent 057,EDP,Middle,3.7,712,"cardamom, apple","lavender, jasmine","musk, patchouli",,synthetic,No,Found,2026-01-15,,Designer,True
+F058,Main sample,Synthetic Brand 12,Scent 058,EDP,Few votes,4.16,112,"grapefruit, lemon","rose, cinnamon","cedar, musk",,synthetic,No,Found,2026-01-15,,Designer,True
+F059,Main sample,Synthetic Brand 12,Scent 059,EDT,Most voted,4.09,10044,"lemon, cardamom","jasmine, cinnamon","vetiver, amber",,synthetic,Yes,Found,2026-01-15,,Designer,True
+F060,Main sample,Synthetic Brand 12,Scent 060,EDT,Middle,3.89,641,"lemon, cardamom","violet, lavender","vanilla, amber",,synthetic,No,Found,2026-01-15,,Designer,True
+F061,Main sample,Synthetic Brand 13,Scent 061,EDT,Most voted,3.79,4045,"cardamom, apple","violet, lavender","amber, patchouli",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F062,Main sample,Synthetic Brand 13,Scent 062,EDP,Middle,3.98,536,"cardamom, pink pepper","cinnamon, violet","vanilla, amber",,synthetic,No,None found,2026-01-15,,Niche,True
+F063,Main sample,Synthetic Brand 13,Scent 063,EDP,Few votes,4.06,68,"lemon, pink pepper","lavender, cinnamon","amber, vanilla, saffron",,synthetic,No,Found,2026-01-15,,Niche,True
+F064,Main sample,Synthetic Brand 13,Scent 064,EDP,Most voted,3.58,3385,"grapefruit, cardamom","cinnamon, jasmine","vetiver, musk",,synthetic,No,Found,2026-01-15,,Niche,True
+F065,Main sample,Synthetic Brand 13,Scent 065,EDP,Middle,3.97,555,,,,"pink pepper, cardamom, rose, geranium, cedar, musk",synthetic,No,None found,2026-01-15,,Niche,True
+F066,Main sample,Synthetic Brand 14,Scent 066,EDP,Most voted,3.91,10065,"bergamot, grapefruit","violet, lavender","cedar, patchouli, oud",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F067,Main sample,Synthetic Brand 14,Scent 067,EDP,Middle,3.68,631,"lemon, pink pepper","cinnamon, jasmine","musk, patchouli",,synthetic,No,Found,2026-01-15,,Niche,True
+F068,Main sample,Synthetic Brand 14,Scent 068,EDP,Few votes,3.77,111,"grapefruit, bergamot","geranium, violet","patchouli, cedar, oud",,synthetic,No,Found,2026-01-15,,Niche,True
+F069,Main sample,Synthetic Brand 14,Scent 069,EDP,Most voted,3.41,3688,"cardamom, lemon","lavender, geranium","vetiver, amber",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F070,Main sample,Synthetic Brand 14,Scent 070,Parfum/Extrait,Middle,3.54,856,"grapefruit, pink pepper","jasmine, rose","vanilla, musk",,synthetic,No,Found,2026-01-15,,Niche,True
+F071,Main sample,Synthetic Brand 15,Scent 071,EDT,Most voted,3.42,2991,"cardamom, apple","cinnamon, rose","cedar, musk",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F072,Main sample,Synthetic Brand 15,Scent 072,EDP,Middle,3.7,605,"apple, lemon","jasmine, lavender","amber, cedar",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F073,Main sample,Synthetic Brand 15,Scent 073,EDP,Few votes,3.72,246,"cardamom, lemon","rose, geranium","vanilla, musk",,synthetic,No,None found,2026-01-15,,Niche,True
+F074,Main sample,Synthetic Brand 15,Scent 074,EDP,Most voted,3.77,4752,"lemon, pink pepper","violet, lavender","amber, vetiver, saffron",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F075,Main sample,Synthetic Brand 15,Scent 075,EDP,Middle,4.04,1252,"bergamot, apple","rose, jasmine","amber, musk",,synthetic,No,None found,2026-01-15,,Niche,True
+F076,Main sample,Synthetic Brand 16,Scent 076,EDP,Most voted,3.84,7198,"apple, grapefruit","cinnamon, jasmine","vetiver, vanilla",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F077,Main sample,Synthetic Brand 16,Scent 077,EDP,Middle,3.67,753,"bergamot, apple","geranium, violet","vetiver, cedar, oud",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F078,Main sample,Synthetic Brand 16,Scent 078,EDP,Few votes,3.79,77,"grapefruit, cardamom","jasmine, cinnamon","cedar, vanilla",,synthetic,No,Found,2026-01-15,,Niche,True
+F079,Main sample,Synthetic Brand 16,Scent 079,EDP,Most voted,3.57,10039,"apple, pink pepper","cinnamon, rose","vetiver, musk",,synthetic,No,None found,2026-01-15,,Niche,True
+F080,Main sample,Synthetic Brand 16,Scent 080,EDP,Middle,3.88,745,"bergamot, apple","rose, geranium","musk, amber",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F081,Main sample,Synthetic Brand 17,Scent 081,EDP,Most voted,3.85,11053,"bergamot, pink pepper","cinnamon, geranium","vanilla, amber",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F082,Main sample,Synthetic Brand 17,Scent 082,EDT,Middle,4.34,600,"cardamom, lemon","jasmine, rose","musk, vanilla, oud",,synthetic,No,None found,2026-01-15,,Niche,True
+F083,Main sample,Synthetic Brand 17,Scent 083,Parfum/Extrait,Few votes,4.11,102,"pink pepper, lemon","rose, cinnamon","musk, amber",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F084,Main sample,Synthetic Brand 17,Scent 084,EDP,Most voted,4.34,7228,"cardamom, lemon","rose, geranium","musk, amber",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F085,Main sample,Synthetic Brand 17,Scent 085,EDT,Middle,4.53,929,"pink pepper, bergamot","rose, cinnamon","musk, patchouli",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F086,Main sample,Synthetic Brand 18,Scent 086,EDT,Most voted,3.54,3663,"pink pepper, lemon","jasmine, lavender","vanilla, amber",,synthetic,No,Found,2026-01-15,,Niche,True
+F087,Main sample,Synthetic Brand 18,Scent 087,EDP,Middle,4.08,613,"cardamom, bergamot","jasmine, geranium","musk, cedar",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F088,Main sample,Synthetic Brand 18,Scent 088,EDP,Few votes,4.1,92,"lemon, pink pepper","geranium, lavender","musk, vetiver, saffron",,synthetic,No,None found,2026-01-15,,Niche,True
+F089,Main sample,Synthetic Brand 18,Scent 089,EDP,Most voted,4.05,4264,"lemon, grapefruit","cinnamon, geranium","amber, vetiver",,synthetic,No,Found,2026-01-15,,Niche,True
+F090,Main sample,Synthetic Brand 18,Scent 090,EDP,Middle,4.56,1049,"bergamot, grapefruit","rose, geranium","amber, cedar",,synthetic,No,Found,2026-01-15,,Niche,True
+F091,Main sample,Synthetic Brand 19,Scent 091,EDT,Most voted,4.68,7591,,,,"bergamot, cardamom, rose, violet, musk, cedar",synthetic,No,None found,2026-01-15,,Niche,True
+F092,Main sample,Synthetic Brand 19,Scent 092,Parfum/Extrait,Middle,4.07,366,"lemon, cardamom","violet, cinnamon","amber, vanilla",,synthetic,No,None found,2026-01-15,,Niche,True
+F093,Main sample,Synthetic Brand 19,Scent 093,EDT,Few votes,3.84,50,"apple, pink pepper","rose, violet","amber, musk, saffron",,synthetic,No,Found,2026-01-15,,Niche,True
+F094,Main sample,Synthetic Brand 19,Scent 094,Parfum/Extrait,Most voted,3.59,3594,"apple, pink pepper","geranium, violet","vetiver, musk",,synthetic,Yes,Found,2026-01-15,,Niche,True
+F095,Main sample,Synthetic Brand 19,Scent 095,EDT,Middle,3.59,838,"pink pepper, apple","violet, jasmine","amber, patchouli",,synthetic,No,None found,2026-01-15,,Niche,True
+F096,Main sample,Synthetic Brand 20,Scent 096,EDP,Most voted,4.12,13532,"apple, cardamom","cinnamon, lavender","amber, cedar",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F097,Main sample,Synthetic Brand 20,Scent 097,EDP,Middle,3.87,687,"grapefruit, pink pepper","cinnamon, rose","amber, vanilla",,synthetic,No,Found,2026-01-15,,Niche,True
+F098,Main sample,Synthetic Brand 20,Scent 098,EDP,Few votes,3.45,111,"bergamot, cardamom","rose, cinnamon","amber, vetiver",,synthetic,No,None found,2026-01-15,,Niche,True
+F099,Main sample,Synthetic Brand 20,Scent 099,EDP,Most voted,3.87,3922,"apple, lemon","cinnamon, lavender","musk, patchouli",,synthetic,No,Found,2026-01-15,,Niche,True
+F100,Main sample,Synthetic Brand 20,Scent 100,EDT,Middle,3.96,526,"lemon, grapefruit","violet, geranium","amber, vanilla",,synthetic,No,None found,2026-01-15,,Niche,True
+F101,Main sample,Synthetic Brand 21,Scent 101,Parfum/Extrait,Most voted,4.15,2742,"pink pepper, apple","rose, geranium","patchouli, amber",,synthetic,No,None found,2026-01-15,,Niche,True
+F102,Main sample,Synthetic Brand 21,Scent 102,EDP,Middle,3.82,791,"lemon, pink pepper","cinnamon, violet","musk, amber",,synthetic,No,Found,2026-01-15,,Niche,True
+F103,Main sample,Synthetic Brand 21,Scent 103,Parfum/Extrait,Few votes,3.83,146,"apple, grapefruit","geranium, violet","cedar, vanilla",,synthetic,No,None found,2026-01-15,,Niche,True
+F104,Main sample,Synthetic Brand 21,Scent 104,Parfum/Extrait,Most voted,3.91,5202,"grapefruit, bergamot","rose, geranium","vetiver, cedar",,synthetic,No,Found,2026-01-15,,Niche,True
+F105,Main sample,Synthetic Brand 21,Scent 105,EDP,Middle,4.0,1399,"grapefruit, lemon","jasmine, cinnamon","patchouli, musk",,synthetic,No,Found,2026-01-15,,Niche,True
+F106,Main sample,Synthetic Brand 22,Scent 106,EDP,Most voted,3.56,6494,"lemon, pink pepper","geranium, cinnamon","amber, vanilla, saffron",,synthetic,No,Found,2026-01-15,,Niche,True
+F107,Main sample,Synthetic Brand 22,Scent 107,Parfum/Extrait,Middle,4.17,788,"cardamom, lemon","lavender, geranium","musk, patchouli",,synthetic,No,Found,2026-01-15,,Niche,True
+F108,Main sample,Synthetic Brand 22,Scent 108,EDP,Few votes,4.72,123,"grapefruit, apple","geranium, rose","vanilla, musk, ambergris",,synthetic,No,Found,2026-01-15,,Niche,True
+F109,Main sample,Synthetic Brand 22,Scent 109,EDP,Most voted,4.13,7292,"grapefruit, lemon","violet, jasmine","patchouli, musk, saffron",,synthetic,No,None found,2026-01-15,,Niche,True
+F110,Main sample,Synthetic Brand 22,Scent 110,EDP,Middle,3.44,1266,,,,"grapefruit, apple, geranium, rose, amber, cedar",synthetic,No,None found,2026-01-15,,Niche,True
+F111,Main sample,Synthetic Brand 23,Scent 111,EDP,Most voted,3.92,4353,"apple, cardamom","jasmine, rose","vetiver, musk",,synthetic,No,None found,2026-01-15,,Niche,True
+F112,Main sample,Synthetic Brand 23,Scent 112,EDP,Middle,3.36,320,"bergamot, lemon","jasmine, geranium","vanilla, vetiver, ambergris",,synthetic,No,None found,2026-01-15,,Niche,True
+F113,Main sample,Synthetic Brand 23,Scent 113,EDP,Few votes,3.57,105,,,,"apple, bergamot, cinnamon, violet, patchouli, amber, oud",synthetic,No,Found,2026-01-15,,Niche,True
+F114,Main sample,Synthetic Brand 23,Scent 114,EDT,Most voted,4.09,4698,"lemon, bergamot","rose, cinnamon","vetiver, amber",,synthetic,No,None found,2026-01-15,,Niche,True
+F115,Main sample,Synthetic Brand 23,Scent 115,EDT,Middle,3.97,791,"apple, bergamot","geranium, rose","musk, vanilla",,synthetic,No,None found,2026-01-15,,Niche,True
+F116,Main sample,Synthetic Brand 24,Scent 116,EDP,Most voted,3.69,11675,"apple, lemon","jasmine, cinnamon","amber, patchouli",,synthetic,No,Found,2026-01-15,,Niche,True
+F117,Main sample,Synthetic Brand 24,Scent 117,EDT,Middle,3.3,515,,,,"lemon, pink pepper, lavender, geranium, vanilla, vetiver, saffron",synthetic,Yes,Found,2026-01-15,,Niche,True
+F118,Main sample,Synthetic Brand 24,Scent 118,EDP,Few votes,3.58,136,"lemon, grapefruit","jasmine, geranium","vetiver, musk",,synthetic,No,Found,2026-01-15,,Niche,True
+F119,Main sample,Synthetic Brand 24,Scent 119,Parfum/Extrait,Most voted,3.95,8759,"pink pepper, grapefruit","cinnamon, lavender","cedar, patchouli",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F120,Main sample,Synthetic Brand 24,Scent 120,EDT,Middle,3.94,962,"apple, bergamot","jasmine, violet","musk, vetiver",,synthetic,Yes,None found,2026-01-15,,Niche,True
+F121,Main sample,Synthetic Brand 25,Scent 121,EDP,Most voted,4.1,9385,"apple, pink pepper","cinnamon, violet","cedar, amber",,synthetic,No,Found,2026-01-15,,Affordable,True
+F122,Main sample,Synthetic Brand 25,Scent 122,EDP,Middle,4.42,666,"bergamot, apple","jasmine, rose","amber, musk",,synthetic,No,Found,2026-01-15,,Affordable,True
+F123,Main sample,Synthetic Brand 25,Scent 123,EDP,Few votes,3.92,76,"bergamot, apple","geranium, violet","musk, patchouli",,synthetic,No,Found,2026-01-15,,Affordable,True
+F124,Main sample,Synthetic Brand 25,Scent 124,EDT,Most voted,4.03,9092,"apple, bergamot","cinnamon, lavender","cedar, musk, saffron",,synthetic,No,Found,2026-01-15,,Affordable,True
+F125,Main sample,Synthetic Brand 25,Scent 125,EDP,Middle,3.88,1067,"apple, pink pepper","jasmine, geranium","cedar, vanilla, ambergris",,synthetic,No,Found,2026-01-15,,Affordable,True
+F126,Main sample,Synthetic Brand 26,Scent 126,EDP,Most voted,3.74,10464,"bergamot, apple","jasmine, violet","vetiver, amber, oud",,synthetic,No,Found,2026-01-15,,Affordable,True
+F127,Main sample,Synthetic Brand 26,Scent 127,EDP,Middle,3.83,871,"cardamom, bergamot","rose, cinnamon","vetiver, musk",,synthetic,No,Found,2026-01-15,,Affordable,True
+F128,Main sample,Synthetic Brand 26,Scent 128,EDT,Few votes,4.1,191,"grapefruit, pink pepper","violet, lavender","vanilla, patchouli",,synthetic,No,Found,2026-01-15,,Affordable,True
+F129,Main sample,Synthetic Brand 26,Scent 129,EDP,Most voted,3.6,5360,"lemon, bergamot","geranium, lavender","amber, vanilla",,synthetic,Yes,Found,2026-01-15,,Affordable,True
+F130,Main sample,Synthetic Brand 26,Scent 130,Parfum/Extrait,Middle,4.38,523,"cardamom, grapefruit","lavender, cinnamon","vanilla, cedar, oud",,synthetic,No,None found,2026-01-15,,Affordable,True
+F131,Main sample,Synthetic Brand 27,Scent 131,EDP,Most voted,4.37,2656,"cardamom, grapefruit","geranium, jasmine","musk, patchouli",,synthetic,No,Found,2026-01-15,,Affordable,True
+F132,Main sample,Synthetic Brand 27,Scent 132,EDT,Middle,3.95,515,"cardamom, bergamot","geranium, jasmine","cedar, patchouli",,synthetic,No,Found,2026-01-15,,Affordable,True
+F133,Main sample,Synthetic Brand 27,Scent 133,Parfum/Extrait,Few votes,3.89,139,"cardamom, lemon","geranium, lavender","patchouli, vetiver",,synthetic,No,Found,2026-01-15,,Affordable,True
+F134,Main sample,Synthetic Brand 27,Scent 134,EDT,Most voted,3.48,3339,"pink pepper, apple","jasmine, lavender","musk, vanilla",,synthetic,No,Found,2026-01-15,,Affordable,True
+F135,Main sample,Synthetic Brand 27,Scent 135,EDT,Middle,4.66,668,"cardamom, lemon","jasmine, cinnamon","cedar, amber",,synthetic,No,Found,2026-01-15,,Affordable,True
+F136,Main sample,Synthetic Brand 28,Scent 136,EDT,Most voted,4.19,13935,"apple, lemon","jasmine, lavender","vanilla, musk",,synthetic,No,Found,2026-01-15,,Affordable,True
+F137,Main sample,Synthetic Brand 28,Scent 137,EDP,Middle,3.96,1123,"apple, bergamot","rose, violet","amber, vanilla",,synthetic,No,Found,2026-01-15,,Affordable,True
+F138,Main sample,Synthetic Brand 28,Scent 138,EDP,Few votes,3.79,205,"cardamom, apple","jasmine, lavender","cedar, musk, oud",,synthetic,No,Found,2026-01-15,,Affordable,True
+F139,Main sample,Synthetic Brand 28,Scent 139,Parfum/Extrait,Most voted,4.02,4036,"cardamom, bergamot","lavender, cinnamon","amber, vetiver",,synthetic,No,Found,2026-01-15,,Affordable,True
+F140,Main sample,Synthetic Brand 28,Scent 140,EDP,Middle,3.59,299,"pink pepper, lemon","rose, geranium","musk, vetiver",,synthetic,No,Found,2026-01-15,,Affordable,True
+F141,Main sample,Synthetic Brand 29,Scent 141,Parfum/Extrait,Most voted,4.01,11005,"lemon, bergamot","lavender, cinnamon","patchouli, cedar",,synthetic,No,Found,2026-01-15,,Affordable,True
+F142,Main sample,Synthetic Brand 29,Scent 142,Parfum/Extrait,Middle,3.65,454,"apple, grapefruit","lavender, geranium","cedar, musk, oud",,synthetic,No,Found,2026-01-15,,Affordable,True
+F143,Main sample,Synthetic Brand 29,Scent 143,EDP,Few votes,4.13,104,,,,"pink pepper, lemon, cinnamon, jasmine, musk, vetiver",synthetic,No,Found,2026-01-15,,Affordable,True
+F144,Main sample,Synthetic Brand 29,Scent 144,EDP,Most voted,3.69,6544,"pink pepper, apple","geranium, rose","musk, amber",,synthetic,No,Found,2026-01-15,,Affordable,True
+F145,Main sample,Synthetic Brand 29,Scent 145,Parfum/Extrait,Middle,4.1,547,"pink pepper, bergamot","violet, rose","amber, patchouli",,synthetic,No,Found,2026-01-15,,Affordable,True
+F146,Main sample,Synthetic Brand 30,Scent 146,EDP,Most voted,3.87,11165,"lemon, pink pepper","geranium, violet","patchouli, vetiver",,synthetic,No,Found,2026-01-15,,Affordable,True
+F147,Main sample,Synthetic Brand 30,Scent 147,EDT,Middle,3.96,1487,"pink pepper, cardamom","geranium, jasmine","patchouli, vanilla",,synthetic,No,Found,2026-01-15,,Affordable,True
+F148,Main sample,Synthetic Brand 30,Scent 148,Parfum/Extrait,Few votes,4.69,125,"bergamot, cardamom","cinnamon, violet","amber, musk",,synthetic,No,Found,2026-01-15,,Affordable,True
+F149,Main sample,Synthetic Brand 30,Scent 149,Unknown,Most voted,4.14,5930,,,,"cardamom, lemon, geranium, violet, musk, cedar",synthetic,No,Found,2026-01-15,,Affordable,True
+F150,Main sample,Synthetic Brand 30,Scent 150,EDP,Middle,3.98,864,,,,"apple, lemon, rose, lavender, vetiver, amber, oud",synthetic,No,Found,2026-01-15,,Affordable,True
+F151,Dupe,Synthetic Dupe House 1,Copy of Scent 002,EDP,,3.81,564,"apple, pink pepper","rose, lavender","vanilla, patchouli",,synthetic,,,2026-01-15,,Dupe house,True
+F152,Dupe,Synthetic Dupe House 2,Copy of Scent 009,EDP,,3.63,698,"lemon, apple","violet, rose","amber, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F153,Dupe,Synthetic Dupe House 1,Copy of Scent 019,EDP,,3.76,606,"cardamom, apple","lavender, violet","vetiver, musk",,synthetic,,,2026-01-15,,Dupe house,True
+F154,Dupe,Synthetic Dupe House 5,Copy of Scent 021,EDP,,3.93,459,"grapefruit, bergamot","violet, lavender","vanilla, patchouli",,synthetic,,,2026-01-15,,Dupe house,True
+F155,Dupe,Synthetic Dupe House 4,Copy of Scent 024,EDP,,4.63,1039,"apple, cardamom","geranium, rose","cedar, amber",,synthetic,,,2026-01-15,,Dupe house,True
+F156,Dupe,Synthetic Dupe House 1,Copy of Scent 025,EDP,,3.47,2216,"cardamom, bergamot","violet, geranium","patchouli, vanilla",,synthetic,,,2026-01-15,,Dupe house,True
+F157,Dupe,Synthetic Dupe House 2,Copy of Scent 032,EDP,,3.97,249,"grapefruit, lemon","violet, rose","amber, vanilla",,synthetic,,,2026-01-15,,Dupe house,True
+F158,Dupe,Synthetic Dupe House 2,Copy of Scent 037,EDP,,3.61,892,"apple, lemon","violet, jasmine","musk, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F159,Dupe,Synthetic Dupe House 1,Copy of Scent 041,EDP,,3.99,582,"grapefruit, cardamom","jasmine, rose","vetiver, amber",,synthetic,,,2026-01-15,,Dupe house,True
+F160,Dupe,Synthetic Dupe House 4,Copy of Scent 042,EDP,,4.14,215,"bergamot, lemon","lavender, rose","vetiver, patchouli",,synthetic,,,2026-01-15,,Dupe house,True
+F161,Dupe,Synthetic Dupe House 2,Copy of Scent 044,EDP,,3.67,438,"bergamot, lemon","cinnamon, violet","vetiver, vanilla, oud",,synthetic,,,2026-01-15,,Dupe house,True
+F162,Dupe,Synthetic Dupe House 4,Copy of Scent 045,EDP,,3.55,1764,"cardamom, apple","violet, rose","vanilla, vetiver",,synthetic,,,2026-01-15,,Dupe house,True
+F163,Dupe,Synthetic Dupe House 1,Copy of Scent 048,EDP,,3.57,1474,"lemon, cardamom","violet, geranium","cedar, amber",,synthetic,,,2026-01-15,,Dupe house,True
+F164,Dupe,Synthetic Dupe House 5,Copy of Scent 050,EDP,,3.67,518,"cardamom, grapefruit","violet, lavender","amber, musk, oud",,synthetic,,,2026-01-15,,Dupe house,True
+F165,Dupe,Synthetic Dupe House 3,Copy of Scent 051,EDP,,3.87,415,"bergamot, apple","rose, lavender","patchouli, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F166,Dupe,Synthetic Dupe House 1,Copy of Scent 059,EDP,,3.81,641,"apple, grapefruit","cinnamon, lavender","musk, vanilla",,synthetic,,,2026-01-15,,Dupe house,True
+F167,Dupe,Synthetic Dupe House 4,Copy of Scent 061,EDP,,3.4,488,"apple, lemon","cinnamon, violet","cedar, vetiver",,synthetic,,,2026-01-15,,Dupe house,True
+F168,Dupe,Synthetic Dupe House 2,Copy of Scent 066,EDP,,3.77,355,"bergamot, grapefruit","violet, lavender","vanilla, amber, saffron",,synthetic,,,2026-01-15,,Dupe house,True
+F169,Dupe,Synthetic Dupe House 4,Copy of Scent 069,EDP,,3.46,304,"apple, grapefruit","lavender, jasmine","musk, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F170,Dupe,Synthetic Dupe House 5,Copy of Scent 071,EDP,,3.33,436,"pink pepper, grapefruit","violet, geranium","amber, vanilla",,synthetic,,,2026-01-15,,Dupe house,True
+F171,Dupe,Synthetic Dupe House 3,Copy of Scent 072,EDP,,3.77,973,"lemon, apple","rose, jasmine","vanilla, musk",,synthetic,,,2026-01-15,,Dupe house,True
+F172,Dupe,Synthetic Dupe House 2,Copy of Scent 074,Unknown,,3.27,2450,"grapefruit, apple","lavender, violet","vanilla, musk, ambergris",,synthetic,,,2026-01-15,,Dupe house,True
+F173,Dupe,Synthetic Dupe House 1,Copy of Scent 076,EDP,,4.1,396,"bergamot, grapefruit","lavender, violet","vanilla, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F174,Dupe,Synthetic Dupe House 4,Copy of Scent 077,EDP,,3.34,1073,"pink pepper, lemon","violet, rose","vetiver, vanilla, saffron",,synthetic,,,2026-01-15,,Dupe house,True
+F175,Dupe,Synthetic Dupe House 3,Copy of Scent 080,EDP,,3.65,312,"grapefruit, apple","violet, cinnamon","amber, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F176,Dupe,Synthetic Dupe House 4,Copy of Scent 081,EDP,,3.57,1771,"cardamom, grapefruit","rose, jasmine","vanilla, musk",,synthetic,,,2026-01-15,,Dupe house,True
+F177,Dupe,Synthetic Dupe House 1,Copy of Scent 083,EDP,,4.12,165,"cardamom, apple","lavender, violet","patchouli, vetiver",,synthetic,,,2026-01-15,,Dupe house,True
+F178,Dupe,Synthetic Dupe House 3,Copy of Scent 084,EDP,,4.06,483,"cardamom, pink pepper","rose, cinnamon","vetiver, amber",,synthetic,,,2026-01-15,,Dupe house,True
+F179,Dupe,Synthetic Dupe House 2,Copy of Scent 085,EDP,,4.82,181,"apple, lemon","cinnamon, lavender","vanilla, musk",,synthetic,,,2026-01-15,,Dupe house,True
+F180,Dupe,Synthetic Dupe House 2,Copy of Scent 087,EDP,,3.99,500,"grapefruit, pink pepper","jasmine, lavender","amber, cedar",,synthetic,,,2026-01-15,,Dupe house,True
+F181,Dupe,Synthetic Dupe House 1,Copy of Scent 094,EDP,,3.72,1264,"bergamot, cardamom","jasmine, rose","musk, vetiver",,synthetic,,,2026-01-15,,Dupe house,True
+F182,Dupe,Synthetic Dupe House 5,Copy of Scent 096,EDP,,4.06,1884,"cardamom, pink pepper","jasmine, lavender","patchouli, amber",,synthetic,,,2026-01-15,,Dupe house,True
+F183,Dupe,Synthetic Dupe House 5,Copy of Scent 117,EDP,,3.44,1829,"cardamom, pink pepper","jasmine, rose","musk, vetiver, iris",,synthetic,,,2026-01-15,,Dupe house,True
+F184,Dupe,Synthetic Dupe House 2,Copy of Scent 119,EDP,,3.65,243,"bergamot, pink pepper","cinnamon, jasmine","vanilla, vetiver",,synthetic,,,2026-01-15,,Dupe house,True
+F185,Dupe,Synthetic Dupe House 3,Copy of Scent 120,EDP,,4.0,149,"lemon, pink pepper","violet, jasmine","patchouli, vanilla",,synthetic,,,2026-01-15,,Dupe house,True
+F186,Dupe,Synthetic Dupe House 4,Copy of Scent 129,EDP,,3.38,131,"apple, grapefruit","violet, rose","amber, patchouli",,synthetic,,,2026-01-15,,Dupe house,True

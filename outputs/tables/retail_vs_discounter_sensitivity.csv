@@ -1,0 +1,10 @@
+"scenario","retail","discounter","flip_to_original","flip_to_dupe"
+"Baseline",0.96717,0.93319,0.03399,1e-05
+"Dupes cost twice as much",0.87413,0.76571,0.10852,1e-04
+"Dupes cost half as much",0.99354,0.98469,0.00885,0
+"Dupes are equally good on average",0.97503,0.94962,0.02542,1e-05
+"Dupes are 0.5 stars worse",0.93835,0.87389,0.06449,3e-05
+"Discounts 15 points deeper",0.96717,0.89124,0.07593,0
+"Discounters carry everything",0.96717,0.9314,0.03578,1e-05
+"Only designer originals",0.98837,0.92513,0.06324,0
+"Only affordable originals",0.44838,0.26343,0.18505,1e-04

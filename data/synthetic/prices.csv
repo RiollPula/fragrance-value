@@ -1,0 +1,502 @@
+fragrance_id,price_type,store,size_ml,price_usd,in_stock,url,date_collected,comments,price_per_ml,is_synthetic
+F001,Retail,Brand website,100.0,234.4,Yes,synthetic,2026-01-15,,2.344,True
+F001,Discounter,Discounter A,100.0,138.0,Yes,synthetic,2026-01-15,,1.38,True
+F001,Discounter,Discounter B,100.0,159.21,Yes,synthetic,2026-01-15,,1.5921,True
+F001,Discounter,Discounter C,100.0,151.36,Yes,synthetic,2026-01-15,,1.5136,True
+F002,Retail,Brand website,100.0,251.18,Yes,synthetic,2026-01-15,,2.5118,True
+F002,Discounter,Discounter A,100.0,166.17,Yes,synthetic,2026-01-15,,1.6617,True
+F002,Discounter,Discounter B,100.0,154.12,Yes,synthetic,2026-01-15,,1.5412,True
+F002,Discounter,Discounter C,100.0,159.05,Yes,synthetic,2026-01-15,,1.5905,True
+F003,Retail,Brand website,100.0,274.31,Yes,synthetic,2026-01-15,,2.7431,True
+F003,Discounter,Discounter A,100.0,168.96,Yes,synthetic,2026-01-15,,1.6896,True
+F003,Discounter,Discounter B,100.0,177.44,Yes,synthetic,2026-01-15,,1.7744,True
+F003,Discounter,Discounter C,100.0,152.62,Yes,synthetic,2026-01-15,,1.5262,True
+F004,Retail,Brand website,100.0,312.5,Yes,synthetic,2026-01-15,,3.125,True
+F004,Authorized seller,Authorized Store,100.0,296.88,Yes,synthetic,2026-01-15,,2.9688,True
+F005,Retail,Brand website,100.0,258.22,Yes,synthetic,2026-01-15,,2.5822,True
+F005,Discounter,Discounter A,100.0,172.53,Yes,synthetic,2026-01-15,,1.7253,True
+F005,Discounter,Discounter B,100.0,165.55,Yes,synthetic,2026-01-15,,1.6555,True
+F005,Discounter,Discounter C,100.0,148.16,Yes,synthetic,2026-01-15,,1.4816,True
+F006,Retail,Brand website,100.0,88.92,Yes,synthetic,2026-01-15,,0.8892,True
+F006,Discounter,Discounter A,100.0,48.77,Yes,synthetic,2026-01-15,,0.4877,True
+F006,Discounter,Discounter B,100.0,42.96,Yes,synthetic,2026-01-15,,0.4296,True
+F006,Discounter,Discounter C,100.0,45.79,No,synthetic,2026-01-15,,0.4579,True
+F007,Retail,Brand website,100.0,41.88,Yes,synthetic,2026-01-15,,0.4188,True
+F007,Authorized seller,Authorized Store,100.0,39.79,Yes,synthetic,2026-01-15,,0.3979,True
+F008,Retail,Brand website,100.0,97.12,Yes,synthetic,2026-01-15,,0.9712,True
+F008,Authorized seller,Authorized Store,100.0,92.27,Yes,synthetic,2026-01-15,,0.9227,True
+F009,Retail,Brand website,100.0,195.19,Yes,synthetic,2026-01-15,,1.9519,True
+F009,Discounter,Discounter B,100.0,113.16,Yes,synthetic,2026-01-15,,1.1316,True
+F009,Discounter,Discounter C,100.0,97.07,Yes,synthetic,2026-01-15,,0.9707,True
+F010,Retail,Brand website,100.0,96.86,Yes,synthetic,2026-01-15,,0.9686,True
+F010,Discounter,Discounter B,100.0,55.58,Yes,synthetic,2026-01-15,,0.5558,True
+F011,Retail,Brand website,100.0,159.26,Yes,synthetic,2026-01-15,,1.5926,True
+F011,Discounter,Discounter B,100.0,103.82,Yes,synthetic,2026-01-15,,1.0382,True
+F011,Discounter,Discounter C,100.0,101.53,Yes,synthetic,2026-01-15,,1.0153,True
+F012,Retail,Brand website,100.0,166.7,Yes,synthetic,2026-01-15,,1.667,True
+F012,Discounter,Discounter A,100.0,97.62,Yes,synthetic,2026-01-15,,0.9762,True
+F012,Discounter,Discounter C,100.0,105.15,Yes,synthetic,2026-01-15,,1.0515,True
+F013,Retail,Brand website,100.0,280.4,Yes,synthetic,2026-01-15,,2.804,True
+F013,Discounter,Discounter B,100.0,167.19,Yes,synthetic,2026-01-15,,1.6719,True
+F014,Retail,Brand website,100.0,128.49,Yes,synthetic,2026-01-15,,1.2849,True
+F014,Discounter,Discounter A,100.0,86.99,Yes,synthetic,2026-01-15,,0.8699,True
+F014,Discounter,Discounter C,100.0,81.23,Yes,synthetic,2026-01-15,,0.8123,True
+F015,Retail,Brand website,100.0,212.73,Yes,synthetic,2026-01-15,,2.1273,True
+F015,Discounter,Discounter A,100.0,132.78,Yes,synthetic,2026-01-15,,1.3278,True
+F015,Discounter,Discounter C,100.0,130.02,Yes,synthetic,2026-01-15,,1.3002,True
+F016,Retail,Brand website,100.0,91.44,Yes,synthetic,2026-01-15,,0.9144,True
+F016,Discounter,Discounter A,100.0,55.06,Yes,synthetic,2026-01-15,,0.5506,True
+F016,Discounter,Discounter C,100.0,54.16,Yes,synthetic,2026-01-15,,0.5416,True
+F017,Retail,Brand website,100.0,160.95,Yes,synthetic,2026-01-15,,1.6095,True
+F017,Discounter,Discounter A,100.0,111.26,Yes,synthetic,2026-01-15,,1.1126,True
+F018,Retail,Brand website,100.0,127.1,Yes,synthetic,2026-01-15,,1.271,True
+F018,Discounter,Discounter B,100.0,77.53,Yes,synthetic,2026-01-15,,0.7753,True
+F018,Discounter,Discounter C,100.0,83.07,Yes,synthetic,2026-01-15,,0.8307,True
+F019,Retail,Brand website,50.0,63.83,Yes,synthetic,2026-01-15,,1.2766,True
+F019,Discounter,Discounter A,50.0,42.17,Yes,synthetic,2026-01-15,,0.8434,True
+F019,Discounter,Discounter B,50.0,44.06,Yes,synthetic,2026-01-15,,0.8812,True
+F019,Discounter,Discounter C,50.0,41.18,Yes,synthetic,2026-01-15,,0.8236,True
+F020,Retail,Brand website,100.0,139.25,Yes,synthetic,2026-01-15,,1.3925,True
+F020,Discounter,Discounter A,100.0,82.84,Yes,synthetic,2026-01-15,,0.8284,True
+F020,Discounter,Discounter B,100.0,90.58,Yes,synthetic,2026-01-15,,0.9058,True
+F020,Discounter,Discounter C,100.0,82.4,Yes,synthetic,2026-01-15,,0.824,True
+F021,Retail,Brand website,50.0,118.36,Yes,synthetic,2026-01-15,,2.3672,True
+F021,Discounter,Discounter A,50.0,70.31,Yes,synthetic,2026-01-15,,1.4062,True
+F021,Discounter,Discounter B,50.0,67.13,Yes,synthetic,2026-01-15,,1.3426,True
+F021,Discounter,Discounter C,50.0,70.03,Yes,synthetic,2026-01-15,,1.4006,True
+F022,Retail,Brand website,100.0,243.65,Yes,synthetic,2026-01-15,,2.4365,True
+F022,Discounter,Discounter A,100.0,146.59,No,synthetic,2026-01-15,,1.4659,True
+F022,Discounter,Discounter B,100.0,147.03,Yes,synthetic,2026-01-15,,1.4703,True
+F022,Discounter,Discounter C,100.0,169.25,Yes,synthetic,2026-01-15,,1.6925,True
+F023,Retail,Brand website,100.0,146.08,Yes,synthetic,2026-01-15,,1.4608,True
+F023,Authorized seller,Authorized Store,100.0,138.77,Yes,synthetic,2026-01-15,,1.3877,True
+F024,Retail,Brand website,75.0,171.16,Yes,synthetic,2026-01-15,,2.2821,True
+F024,Discounter,Discounter A,75.0,117.57,Yes,synthetic,2026-01-15,,1.5676,True
+F024,Discounter,Discounter B,75.0,100.98,Yes,synthetic,2026-01-15,,1.3464,True
+F024,Discounter,Discounter C,75.0,111.84,No,synthetic,2026-01-15,,1.4912,True
+F025,Retail,Brand website,100.0,176.38,Yes,synthetic,2026-01-15,,1.7638,True
+F025,Discounter,Discounter A,100.0,104.67,No,synthetic,2026-01-15,,1.0467,True
+F025,Discounter,Discounter B,100.0,109.27,Yes,synthetic,2026-01-15,,1.0927,True
+F025,Discounter,Discounter C,100.0,113.5,Yes,synthetic,2026-01-15,,1.135,True
+F026,Retail,Brand website,100.0,119.9,Yes,synthetic,2026-01-15,,1.199,True
+F026,Discounter,Discounter A,100.0,86.32,Yes,synthetic,2026-01-15,,0.8632,True
+F026,Discounter,Discounter B,100.0,91.45,Yes,synthetic,2026-01-15,,0.9145,True
+F026,Discounter,Discounter C,100.0,93.63,Yes,synthetic,2026-01-15,,0.9363,True
+F027,Retail,Brand website,100.0,207.06,Yes,synthetic,2026-01-15,,2.0706,True
+F027,Discounter,Discounter A,100.0,166.61,Yes,synthetic,2026-01-15,,1.6661,True
+F027,Discounter,Discounter B,100.0,159.48,No,synthetic,2026-01-15,,1.5948,True
+F027,Discounter,Discounter C,100.0,191.44,Yes,synthetic,2026-01-15,,1.9144,True
+F028,Retail,Brand website,100.0,171.88,Yes,synthetic,2026-01-15,,1.7188,True
+F028,Discounter,Discounter A,100.0,150.21,No,synthetic,2026-01-15,,1.5021,True
+F028,Discounter,Discounter C,100.0,135.13,Yes,synthetic,2026-01-15,,1.3513,True
+F029,Retail,Brand website,75.0,160.95,Yes,synthetic,2026-01-15,,2.146,True
+F029,Discounter,Discounter B,75.0,128.25,Yes,synthetic,2026-01-15,,1.71,True
+F029,Discounter,Discounter C,75.0,136.58,No,synthetic,2026-01-15,,1.8211,True
+F030,Retail,Brand website,100.0,240.01,Yes,synthetic,2026-01-15,,2.4001,True
+F030,Discounter,Discounter B,100.0,175.66,Yes,synthetic,2026-01-15,,1.7566,True
+F031,Retail,Brand website,100.0,201.4,Yes,synthetic,2026-01-15,,2.014,True
+F031,Discounter,Discounter A,100.0,143.8,Yes,synthetic,2026-01-15,,1.438,True
+F031,Discounter,Discounter B,100.0,153.34,Yes,synthetic,2026-01-15,,1.5334,True
+F031,Discounter,Discounter C,100.0,147.65,Yes,synthetic,2026-01-15,,1.4765,True
+F032,Retail,Brand website,100.0,268.68,Yes,synthetic,2026-01-15,,2.6868,True
+F032,Discounter,Discounter A,100.0,165.13,Yes,synthetic,2026-01-15,,1.6513,True
+F032,Discounter,Discounter C,100.0,175.35,Yes,synthetic,2026-01-15,,1.7535,True
+F033,Retail,Brand website,100.0,200.41,Yes,synthetic,2026-01-15,,2.0041,True
+F033,Discounter,Discounter A,100.0,134.71,Yes,synthetic,2026-01-15,,1.3471,True
+F033,Discounter,Discounter B,100.0,133.48,Yes,synthetic,2026-01-15,,1.3348,True
+F033,Discounter,Discounter C,100.0,129.36,Yes,synthetic,2026-01-15,,1.2936,True
+F034,Retail,Brand website,100.0,104.29,Yes,synthetic,2026-01-15,,1.0429,True
+F034,Discounter,Discounter A,100.0,67.17,Yes,synthetic,2026-01-15,,0.6717,True
+F034,Discounter,Discounter B,100.0,72.52,Yes,synthetic,2026-01-15,,0.7252,True
+F035,Retail,Brand website,75.0,240.16,Yes,synthetic,2026-01-15,,3.2021,True
+F035,Discounter,Discounter A,75.0,161.5,Yes,synthetic,2026-01-15,,2.1533,True
+F035,Discounter,Discounter B,75.0,164.13,Yes,synthetic,2026-01-15,,2.1884,True
+F036,Retail,Brand website,100.0,94.12,Yes,synthetic,2026-01-15,,0.9412,True
+F036,Discounter,Discounter A,100.0,55.01,Yes,synthetic,2026-01-15,,0.5501,True
+F036,Discounter,Discounter B,100.0,59.96,Yes,synthetic,2026-01-15,,0.5996,True
+F037,Retail,Brand website,100.0,155.06,Yes,synthetic,2026-01-15,,1.5506,True
+F037,Discounter,Discounter A,100.0,88.55,Yes,synthetic,2026-01-15,,0.8855,True
+F037,Discounter,Discounter B,100.0,85.08,Yes,synthetic,2026-01-15,,0.8508,True
+F037,Discounter,Discounter C,100.0,93.4,Yes,synthetic,2026-01-15,,0.934,True
+F038,Retail,Brand website,100.0,139.03,Yes,synthetic,2026-01-15,,1.3903,True
+F038,Discounter,Discounter A,100.0,97.22,Yes,synthetic,2026-01-15,,0.9722,True
+F038,Discounter,Discounter B,100.0,76.79,Yes,synthetic,2026-01-15,,0.7679,True
+F039,Retail,Brand website,100.0,145.12,Yes,synthetic,2026-01-15,,1.4512,True
+F039,Discounter,Discounter A,100.0,93.96,Yes,synthetic,2026-01-15,,0.9396,True
+F039,Discounter,Discounter B,100.0,75.89,Yes,synthetic,2026-01-15,,0.7589,True
+F039,Discounter,Discounter C,100.0,79.61,Yes,synthetic,2026-01-15,,0.7961,True
+F040,Retail,Brand website,100.0,157.66,Yes,synthetic,2026-01-15,,1.5766,True
+F040,Discounter,Discounter A,100.0,93.62,Yes,synthetic,2026-01-15,,0.9362,True
+F040,Discounter,Discounter C,100.0,95.31,Yes,synthetic,2026-01-15,,0.9531,True
+F041,Retail,Brand website,100.0,208.51,Yes,synthetic,2026-01-15,,2.0851,True
+F041,Discounter,Discounter B,100.0,149.88,Yes,synthetic,2026-01-15,,1.4988,True
+F041,Discounter,Discounter C,100.0,141.99,Yes,synthetic,2026-01-15,,1.4199,True
+F042,Retail,Brand website,100.0,206.27,Yes,synthetic,2026-01-15,,2.0627,True
+F042,Discounter,Discounter A,100.0,147.06,Yes,synthetic,2026-01-15,,1.4706,True
+F042,Discounter,Discounter B,100.0,145.17,Yes,synthetic,2026-01-15,,1.4517,True
+F042,Discounter,Discounter C,100.0,131.73,Yes,synthetic,2026-01-15,,1.3173,True
+F043,Retail,Brand website,100.0,157.75,Yes,synthetic,2026-01-15,,1.5775,True
+F043,Discounter,Discounter A,100.0,104.85,Yes,synthetic,2026-01-15,,1.0485,True
+F043,Discounter,Discounter B,100.0,111.8,Yes,synthetic,2026-01-15,,1.118,True
+F043,Discounter,Discounter C,100.0,108.26,Yes,synthetic,2026-01-15,,1.0826,True
+F044,Retail,Brand website,100.0,211.83,Yes,synthetic,2026-01-15,,2.1183,True
+F044,Discounter,Discounter A,100.0,148.82,Yes,synthetic,2026-01-15,,1.4882,True
+F044,Discounter,Discounter C,100.0,126.25,Yes,synthetic,2026-01-15,,1.2625,True
+F045,Retail,Brand website,50.0,144.06,Yes,synthetic,2026-01-15,,2.8812,True
+F045,Discounter,Discounter A,50.0,108.5,Yes,synthetic,2026-01-15,,2.17,True
+F045,Discounter,Discounter B,50.0,88.53,No,synthetic,2026-01-15,,1.7706,True
+F045,Discounter,Discounter C,50.0,99.34,Yes,synthetic,2026-01-15,,1.9868,True
+F046,Retail,Brand website,50.0,77.7,Yes,synthetic,2026-01-15,,1.554,True
+F046,Discounter,Discounter A,50.0,51.24,Yes,synthetic,2026-01-15,,1.0248,True
+F046,Discounter,Discounter B,50.0,50.33,Yes,synthetic,2026-01-15,,1.0066,True
+F047,Retail,Brand website,100.0,159.98,Yes,synthetic,2026-01-15,,1.5998,True
+F047,Discounter,Discounter A,100.0,101.06,Yes,synthetic,2026-01-15,,1.0106,True
+F047,Discounter,Discounter B,100.0,100.04,No,synthetic,2026-01-15,,1.0004,True
+F047,Discounter,Discounter C,100.0,103.87,Yes,synthetic,2026-01-15,,1.0387,True
+F048,Retail,Brand website,100.0,267.03,Yes,synthetic,2026-01-15,,2.6703,True
+F048,Discounter,Discounter A,100.0,176.27,Yes,synthetic,2026-01-15,,1.7627,True
+F048,Discounter,Discounter C,100.0,177.81,Yes,synthetic,2026-01-15,,1.7781,True
+F049,Retail,Brand website,100.0,352.01,Yes,synthetic,2026-01-15,,3.5201,True
+F049,Discounter,Discounter B,100.0,221.95,Yes,synthetic,2026-01-15,,2.2195,True
+F050,Retail,Brand website,100.0,183.61,Yes,synthetic,2026-01-15,,1.8361,True
+F050,Discounter,Discounter C,100.0,122.75,Yes,synthetic,2026-01-15,,1.2275,True
+F051,Retail,Brand website,75.0,332.97,Yes,synthetic,2026-01-15,,4.4396,True
+F051,Discounter,Discounter B,75.0,211.04,Yes,synthetic,2026-01-15,,2.8139,True
+F051,Discounter,Discounter C,75.0,234.8,Yes,synthetic,2026-01-15,,3.1307,True
+F052,Retail,Brand website,100.0,268.78,Yes,synthetic,2026-01-15,,2.6878,True
+F052,Discounter,Discounter A,100.0,161.92,Yes,synthetic,2026-01-15,,1.6192,True
+F052,Discounter,Discounter B,100.0,182.22,Yes,synthetic,2026-01-15,,1.8222,True
+F052,Discounter,Discounter C,100.0,173.26,Yes,synthetic,2026-01-15,,1.7326,True
+F053,Retail,Brand website,75.0,104.48,Yes,synthetic,2026-01-15,,1.3931,True
+F053,Discounter,Discounter A,75.0,77.32,Yes,synthetic,2026-01-15,,1.0309,True
+F053,Discounter,Discounter B,75.0,66.08,Yes,synthetic,2026-01-15,,0.8811,True
+F053,Discounter,Discounter C,75.0,64.81,Yes,synthetic,2026-01-15,,0.8641,True
+F054,Retail,Brand website,100.0,168.56,Yes,synthetic,2026-01-15,,1.6856,True
+F054,Discounter,Discounter A,100.0,117.09,Yes,synthetic,2026-01-15,,1.1709,True
+F054,Discounter,Discounter B,100.0,112.66,Yes,synthetic,2026-01-15,,1.1266,True
+F054,Discounter,Discounter C,100.0,110.41,Yes,synthetic,2026-01-15,,1.1041,True
+F055,Retail,Brand website,50.0,156.57,Yes,synthetic,2026-01-15,,3.1314,True
+F055,Discounter,Discounter B,50.0,104.53,Yes,synthetic,2026-01-15,,2.0906,True
+F055,Discounter,Discounter C,50.0,101.42,Yes,synthetic,2026-01-15,,2.0284,True
+F056,Retail,Brand website,100.0,72.35,Yes,synthetic,2026-01-15,,0.7235,True
+F056,Authorized seller,Authorized Store,100.0,68.73,Yes,synthetic,2026-01-15,,0.6873,True
+F057,Retail,Brand website,100.0,121.24,Yes,synthetic,2026-01-15,,1.2124,True
+F057,Discounter,Discounter A,100.0,93.93,No,synthetic,2026-01-15,,0.9393,True
+F057,Discounter,Discounter B,100.0,92.62,Yes,synthetic,2026-01-15,,0.9262,True
+F057,Discounter,Discounter C,100.0,85.6,Yes,synthetic,2026-01-15,,0.856,True
+F058,Retail,Brand website,100.0,164.42,Yes,synthetic,2026-01-15,,1.6442,True
+F058,Discounter,Discounter A,100.0,125.95,No,synthetic,2026-01-15,,1.2595,True
+F058,Discounter,Discounter B,100.0,119.35,Yes,synthetic,2026-01-15,,1.1935,True
+F058,Discounter,Discounter C,100.0,138.33,Yes,synthetic,2026-01-15,,1.3833,True
+F059,Retail,Brand website,100.0,95.66,Yes,synthetic,2026-01-15,,0.9566,True
+F059,Discounter,Discounter B,100.0,71.49,Yes,synthetic,2026-01-15,,0.7149,True
+F060,Retail,Brand website,100.0,140.87,Yes,synthetic,2026-01-15,,1.4087,True
+F060,Discounter,Discounter A,100.0,119.09,Yes,synthetic,2026-01-15,,1.1909,True
+F060,Discounter,Discounter B,100.0,110.08,Yes,synthetic,2026-01-15,,1.1008,True
+F060,Discounter,Discounter C,100.0,109.08,Yes,synthetic,2026-01-15,,1.0908,True
+F061,Retail,Brand website,100.0,224.76,Yes,synthetic,2026-01-15,,2.2476,True
+F061,Discounter,Discounter A,100.0,204.54,Yes,synthetic,2026-01-15,,2.0454,True
+F061,Discounter,Discounter B,100.0,187.09,Yes,synthetic,2026-01-15,,1.8709,True
+F061,Discounter,Discounter C,100.0,193.18,Yes,synthetic,2026-01-15,,1.9318,True
+F062,Retail,Brand website,100.0,188.79,Yes,synthetic,2026-01-15,,1.8879,True
+F062,Authorized seller,Authorized Store,100.0,179.35,Yes,synthetic,2026-01-15,,1.7935,True
+F063,Retail,Brand website,100.0,216.17,Yes,synthetic,2026-01-15,,2.1617,True
+F063,Discounter,Discounter A,100.0,175.47,Yes,synthetic,2026-01-15,,1.7547,True
+F063,Discounter,Discounter C,100.0,175.29,Yes,synthetic,2026-01-15,,1.7529,True
+F064,Retail,Brand website,75.0,150.2,Yes,synthetic,2026-01-15,,2.0027,True
+F064,Discounter,Discounter A,75.0,122.27,Yes,synthetic,2026-01-15,,1.6303,True
+F064,Discounter,Discounter B,75.0,121.3,Yes,synthetic,2026-01-15,,1.6173,True
+F064,Discounter,Discounter C,75.0,112.99,Yes,synthetic,2026-01-15,,1.5065,True
+F065,Retail,Brand website,50.0,129.32,Yes,synthetic,2026-01-15,,2.5864,True
+F065,Authorized seller,Authorized Store,50.0,122.86,Yes,synthetic,2026-01-15,,2.4572,True
+F066,Retail,Brand website,50.0,114.48,Yes,synthetic,2026-01-15,,2.2896,True
+F066,Authorized seller,Authorized Store,50.0,108.76,Yes,synthetic,2026-01-15,,2.1752,True
+F067,Retail,Brand website,100.0,229.34,Yes,synthetic,2026-01-15,,2.2934,True
+F067,Discounter,Discounter A,100.0,235.07,Yes,synthetic,2026-01-15,,2.3507,True
+F067,Discounter,Discounter B,100.0,218.38,Yes,synthetic,2026-01-15,,2.1838,True
+F067,Discounter,Discounter C,100.0,214.51,Yes,synthetic,2026-01-15,,2.1451,True
+F068,Retail,Brand website,50.0,106.74,Yes,synthetic,2026-01-15,,2.1348,True
+F068,Discounter,Discounter B,50.0,100.98,Yes,synthetic,2026-01-15,,2.0196,True
+F068,Discounter,Discounter C,50.0,96.98,Yes,synthetic,2026-01-15,,1.9396,True
+F069,Retail,Brand website,100.0,206.8,Yes,synthetic,2026-01-15,,2.068,True
+F069,Discounter,Discounter A,100.0,184.62,Yes,synthetic,2026-01-15,,1.8462,True
+F069,Discounter,Discounter B,100.0,212.81,Yes,synthetic,2026-01-15,,2.1281,True
+F070,Retail,Brand website,100.0,275.91,Yes,synthetic,2026-01-15,,2.7591,True
+F070,Discounter,Discounter A,100.0,253.53,Yes,synthetic,2026-01-15,,2.5353,True
+F070,Discounter,Discounter B,100.0,283.61,Yes,synthetic,2026-01-15,,2.8361,True
+F070,Discounter,Discounter C,100.0,285.57,Yes,synthetic,2026-01-15,,2.8557,True
+F071,Retail,Brand website,100.0,179.36,Yes,synthetic,2026-01-15,,1.7936,True
+F071,Discounter,Discounter A,100.0,141.18,Yes,synthetic,2026-01-15,,1.4118,True
+F072,Retail,Brand website,100.0,245.46,Yes,synthetic,2026-01-15,,2.4546,True
+F072,Authorized seller,Authorized Store,100.0,233.18,Yes,synthetic,2026-01-15,,2.3318,True
+F073,Retail,Brand website,50.0,188.23,Yes,synthetic,2026-01-15,,3.7646,True
+F073,Authorized seller,Authorized Store,50.0,178.82,Yes,synthetic,2026-01-15,,3.5764,True
+F074,Retail,Brand website,75.0,524.38,Yes,synthetic,2026-01-15,,6.9917,True
+F074,Discounter,Discounter A,75.0,473.35,Yes,synthetic,2026-01-15,,6.3113,True
+F074,Discounter,Discounter B,75.0,491.91,No,synthetic,2026-01-15,,6.5588,True
+F074,Discounter,Discounter C,75.0,467.5,Yes,synthetic,2026-01-15,,6.2333,True
+F075,Retail,Brand website,100.0,252.55,Yes,synthetic,2026-01-15,,2.5255,True
+F075,Authorized seller,Authorized Store,100.0,239.93,Yes,synthetic,2026-01-15,,2.3993,True
+F076,Retail,Brand website,100.0,282.45,Yes,synthetic,2026-01-15,,2.8245,True
+F076,Discounter,Discounter A,100.0,267.41,Yes,synthetic,2026-01-15,,2.6741,True
+F076,Discounter,Discounter B,100.0,270.78,Yes,synthetic,2026-01-15,,2.7078,True
+F076,Discounter,Discounter C,100.0,250.94,Yes,synthetic,2026-01-15,,2.5094,True
+F077,Retail,Brand website,100.0,234.28,Yes,synthetic,2026-01-15,,2.3428,True
+F077,Authorized seller,Authorized Store,100.0,222.56,Yes,synthetic,2026-01-15,,2.2256,True
+F078,Retail,Brand website,100.0,241.42,Yes,synthetic,2026-01-15,,2.4142,True
+F078,Discounter,Discounter B,100.0,212.83,Yes,synthetic,2026-01-15,,2.1283,True
+F078,Discounter,Discounter C,100.0,220.59,Yes,synthetic,2026-01-15,,2.2059,True
+F079,Retail,Brand website,100.0,330.97,Yes,synthetic,2026-01-15,,3.3097,True
+F079,Authorized seller,Authorized Store,100.0,314.42,Yes,synthetic,2026-01-15,,3.1442,True
+F080,Retail,Brand website,50.0,182.05,Yes,synthetic,2026-01-15,,3.641,True
+F080,Authorized seller,Authorized Store,50.0,172.94,Yes,synthetic,2026-01-15,,3.4588,True
+F081,Retail,Brand website,100.0,381.41,Yes,synthetic,2026-01-15,,3.8141,True
+F081,Authorized seller,Authorized Store,100.0,362.34,Yes,synthetic,2026-01-15,,3.6234,True
+F082,Retail,Brand website,100.0,424.05,Yes,synthetic,2026-01-15,,4.2405,True
+F082,Authorized seller,Authorized Store,100.0,402.84,Yes,synthetic,2026-01-15,,4.0284,True
+F083,Retail,Brand website,100.0,553.47,Yes,synthetic,2026-01-15,,5.5347,True
+F083,Discounter,Discounter A,100.0,519.59,Yes,synthetic,2026-01-15,,5.1959,True
+F084,Retail,Brand website,100.0,221.09,Yes,synthetic,2026-01-15,,2.2109,True
+F084,Discounter,Discounter A,100.0,193.76,No,synthetic,2026-01-15,,1.9376,True
+F084,Discounter,Discounter C,100.0,217.84,Yes,synthetic,2026-01-15,,2.1784,True
+F085,Retail,Brand website,100.0,384.35,Yes,synthetic,2026-01-15,,3.8435,True
+F085,Discounter,Discounter A,100.0,323.66,No,synthetic,2026-01-15,,3.2366,True
+F085,Discounter,Discounter B,100.0,341.01,No,synthetic,2026-01-15,,3.4101,True
+F085,Discounter,Discounter C,100.0,369.75,Yes,synthetic,2026-01-15,,3.6975,True
+F086,Retail,Brand website,100.0,103.29,Yes,synthetic,2026-01-15,,1.0329,True
+F086,Discounter,Discounter A,100.0,91.52,No,synthetic,2026-01-15,,0.9152,True
+F086,Discounter,Discounter B,100.0,85.98,Yes,synthetic,2026-01-15,,0.8598,True
+F086,Discounter,Discounter C,100.0,88.59,Yes,synthetic,2026-01-15,,0.8859,True
+F087,Retail,Brand website,100.0,147.16,Yes,synthetic,2026-01-15,,1.4716,True
+F087,Discounter,Discounter A,100.0,121.87,Yes,synthetic,2026-01-15,,1.2187,True
+F087,Discounter,Discounter B,100.0,117.74,Yes,synthetic,2026-01-15,,1.1774,True
+F087,Discounter,Discounter C,100.0,130.93,Yes,synthetic,2026-01-15,,1.3093,True
+F088,Retail,Brand website,100.0,182.46,Yes,synthetic,2026-01-15,,1.8246,True
+F088,Authorized seller,Authorized Store,100.0,173.34,Yes,synthetic,2026-01-15,,1.7334,True
+F089,Retail,Brand website,100.0,146.1,Yes,synthetic,2026-01-15,,1.461,True
+F089,Discounter,Discounter A,100.0,130.87,Yes,synthetic,2026-01-15,,1.3087,True
+F090,Retail,Brand website,100.0,172.78,Yes,synthetic,2026-01-15,,1.7278,True
+F090,Discounter,Discounter A,100.0,137.48,Yes,synthetic,2026-01-15,,1.3748,True
+F090,Discounter,Discounter B,100.0,152.85,Yes,synthetic,2026-01-15,,1.5285,True
+F090,Discounter,Discounter C,100.0,146.81,Yes,synthetic,2026-01-15,,1.4681,True
+F091,Retail,Brand website,100.0,163.28,Yes,synthetic,2026-01-15,,1.6328,True
+F091,Authorized seller,Authorized Store,100.0,155.11,Yes,synthetic,2026-01-15,,1.5511,True
+F092,Retail,Brand website,100.0,316.32,Yes,synthetic,2026-01-15,,3.1632,True
+F092,Authorized seller,Authorized Store,100.0,300.5,Yes,synthetic,2026-01-15,,3.005,True
+F093,Retail,Brand website,50.0,129.37,Yes,synthetic,2026-01-15,,2.5874,True
+F093,Discounter,Discounter A,50.0,99.95,Yes,synthetic,2026-01-15,,1.999,True
+F093,Discounter,Discounter B,50.0,101.55,Yes,synthetic,2026-01-15,,2.031,True
+F093,Discounter,Discounter C,50.0,113.34,Yes,synthetic,2026-01-15,,2.2668,True
+F094,Retail,Brand website,100.0,243.98,Yes,synthetic,2026-01-15,,2.4398,True
+F094,Discounter,Discounter A,100.0,194.16,Yes,synthetic,2026-01-15,,1.9416,True
+F094,Discounter,Discounter B,100.0,222.24,Yes,synthetic,2026-01-15,,2.2224,True
+F094,Discounter,Discounter C,100.0,185.3,Yes,synthetic,2026-01-15,,1.853,True
+F095,Retail,Brand website,100.0,243.19,Yes,synthetic,2026-01-15,,2.4319,True
+F095,Authorized seller,Authorized Store,100.0,231.03,Yes,synthetic,2026-01-15,,2.3103,True
+F096,Retail,Brand website,50.0,151.69,Yes,synthetic,2026-01-15,,3.0338,True
+F096,Authorized seller,Authorized Store,50.0,144.1,Yes,synthetic,2026-01-15,,2.882,True
+F097,Retail,Brand website,100.0,224.98,Yes,synthetic,2026-01-15,,2.2498,True
+F097,Discounter,Discounter A,100.0,182.17,Yes,synthetic,2026-01-15,,1.8217,True
+F097,Discounter,Discounter B,100.0,194.84,No,synthetic,2026-01-15,,1.9484,True
+F098,Retail,Brand website,50.0,109.26,Yes,synthetic,2026-01-15,,2.1852,True
+F098,Authorized seller,Authorized Store,50.0,103.8,Yes,synthetic,2026-01-15,,2.076,True
+F099,Retail,Brand website,50.0,151.51,Yes,synthetic,2026-01-15,,3.0302,True
+F099,Discounter,Discounter A,50.0,119.43,Yes,synthetic,2026-01-15,,2.3886,True
+F099,Discounter,Discounter B,50.0,111.47,Yes,synthetic,2026-01-15,,2.2294,True
+F099,Discounter,Discounter C,50.0,127.03,Yes,synthetic,2026-01-15,,2.5406,True
+F100,Retail,Brand website,100.0,316.23,Yes,synthetic,2026-01-15,,3.1623,True
+F100,Authorized seller,Authorized Store,100.0,300.42,Yes,synthetic,2026-01-15,,3.0042,True
+F101,Retail,Brand website,100.0,218.68,Yes,synthetic,2026-01-15,,2.1868,True
+F101,Authorized seller,Authorized Store,100.0,207.75,Yes,synthetic,2026-01-15,,2.0775,True
+F102,Retail,Brand website,100.0,263.68,Yes,synthetic,2026-01-15,,2.6368,True
+F102,Discounter,Discounter B,100.0,246.34,Yes,synthetic,2026-01-15,,2.4634,True
+F102,Discounter,Discounter C,100.0,248.13,Yes,synthetic,2026-01-15,,2.4813,True
+F103,Retail,Brand website,100.0,163.87,Yes,synthetic,2026-01-15,,1.6387,True
+F103,Authorized seller,Authorized Store,100.0,155.68,Yes,synthetic,2026-01-15,,1.5568,True
+F104,Retail,Brand website,50.0,162.55,Yes,synthetic,2026-01-15,,3.251,True
+F104,Discounter,Discounter A,50.0,165.44,Yes,synthetic,2026-01-15,,3.3088,True
+F104,Discounter,Discounter B,50.0,150.43,Yes,synthetic,2026-01-15,,3.0086,True
+F104,Discounter,Discounter C,50.0,156.16,Yes,synthetic,2026-01-15,,3.1232,True
+F105,Retail,Brand website,100.0,280.95,Yes,synthetic,2026-01-15,,2.8095,True
+F105,Discounter,Discounter A,100.0,252.88,Yes,synthetic,2026-01-15,,2.5288,True
+F105,Discounter,Discounter C,100.0,264.2,Yes,synthetic,2026-01-15,,2.642,True
+F106,Retail,Brand website,100.0,117.41,Yes,synthetic,2026-01-15,,1.1741,True
+F106,Discounter,Discounter A,100.0,108.36,Yes,synthetic,2026-01-15,,1.0836,True
+F106,Discounter,Discounter B,100.0,110.97,Yes,synthetic,2026-01-15,,1.1097,True
+F106,Discounter,Discounter C,100.0,99.36,Yes,synthetic,2026-01-15,,0.9936,True
+F107,Retail,Brand website,50.0,78.6,Yes,synthetic,2026-01-15,,1.572,True
+F107,Discounter,Discounter A,50.0,67.29,Yes,synthetic,2026-01-15,,1.3458,True
+F107,Discounter,Discounter B,50.0,61.67,Yes,synthetic,2026-01-15,,1.2334,True
+F107,Discounter,Discounter C,50.0,72.61,Yes,synthetic,2026-01-15,,1.4522,True
+F108,Retail,Brand website,100.0,149.83,Yes,synthetic,2026-01-15,,1.4983,True
+F108,Discounter,Discounter A,100.0,140.51,Yes,synthetic,2026-01-15,,1.4051,True
+F108,Discounter,Discounter C,100.0,130.33,Yes,synthetic,2026-01-15,,1.3033,True
+F109,Retail,Brand website,75.0,158.36,Yes,synthetic,2026-01-15,,2.1115,True
+F109,Authorized seller,Authorized Store,75.0,150.45,Yes,synthetic,2026-01-15,,2.006,True
+F110,Retail,Brand website,100.0,173.51,Yes,synthetic,2026-01-15,,1.7351,True
+F110,Authorized seller,Authorized Store,100.0,164.83,Yes,synthetic,2026-01-15,,1.6483,True
+F111,Retail,Brand website,100.0,469.43,Yes,synthetic,2026-01-15,,4.6943,True
+F111,Authorized seller,Authorized Store,100.0,445.96,Yes,synthetic,2026-01-15,,4.4596,True
+F112,Retail,Brand website,100.0,377.07,Yes,synthetic,2026-01-15,,3.7707,True
+F112,Authorized seller,Authorized Store,100.0,358.22,Yes,synthetic,2026-01-15,,3.5822,True
+F113,Retail,Brand website,100.0,346.61,Yes,synthetic,2026-01-15,,3.4661,True
+F113,Discounter,Discounter A,100.0,311.76,Yes,synthetic,2026-01-15,,3.1176,True
+F113,Discounter,Discounter C,100.0,307.21,Yes,synthetic,2026-01-15,,3.0721,True
+F114,Retail,Brand website,100.0,377.59,Yes,synthetic,2026-01-15,,3.7759,True
+F114,Authorized seller,Authorized Store,100.0,358.71,Yes,synthetic,2026-01-15,,3.5871,True
+F115,Retail,Brand website,75.0,174.51,Yes,synthetic,2026-01-15,,2.3268,True
+F115,Authorized seller,Authorized Store,75.0,165.79,Yes,synthetic,2026-01-15,,2.2105,True
+F116,Retail,Brand website,75.0,157.0,Yes,synthetic,2026-01-15,,2.0933,True
+F116,Discounter,Discounter A,75.0,156.44,Yes,synthetic,2026-01-15,,2.0859,True
+F116,Discounter,Discounter B,75.0,163.63,Yes,synthetic,2026-01-15,,2.1817,True
+F117,Retail,Brand website,100.0,304.53,Yes,synthetic,2026-01-15,,3.0453,True
+F117,Discounter,Discounter B,100.0,271.07,Yes,synthetic,2026-01-15,,2.7107,True
+F117,Discounter,Discounter C,100.0,291.06,Yes,synthetic,2026-01-15,,2.9106,True
+F118,Retail,Brand website,100.0,292.68,Yes,synthetic,2026-01-15,,2.9268,True
+F118,Discounter,Discounter A,100.0,265.83,Yes,synthetic,2026-01-15,,2.6583,True
+F118,Discounter,Discounter B,100.0,259.99,Yes,synthetic,2026-01-15,,2.5999,True
+F118,Discounter,Discounter C,100.0,308.68,Yes,synthetic,2026-01-15,,3.0868,True
+F119,Retail,Brand website,100.0,403.28,Yes,synthetic,2026-01-15,,4.0328,True
+F119,Authorized seller,Authorized Store,100.0,383.12,Yes,synthetic,2026-01-15,,3.8312,True
+F120,Retail,Brand website,100.0,239.49,Yes,synthetic,2026-01-15,,2.3949,True
+F120,Authorized seller,Authorized Store,100.0,227.51,Yes,synthetic,2026-01-15,,2.2751,True
+F121,Retail,Brand website,100.0,29.45,Yes,synthetic,2026-01-15,,0.2945,True
+F121,Discounter,Discounter A,100.0,17.13,Yes,synthetic,2026-01-15,,0.1713,True
+F121,Discounter,Discounter B,100.0,19.2,Yes,synthetic,2026-01-15,,0.192,True
+F121,Discounter,Discounter C,100.0,19.51,Yes,synthetic,2026-01-15,,0.1951,True
+F122,Retail,Brand website,100.0,29.05,Yes,synthetic,2026-01-15,,0.2905,True
+F122,Discounter,Discounter A,100.0,18.78,Yes,synthetic,2026-01-15,,0.1878,True
+F122,Discounter,Discounter B,100.0,18.45,No,synthetic,2026-01-15,,0.1845,True
+F122,Discounter,Discounter C,100.0,19.46,Yes,synthetic,2026-01-15,,0.1946,True
+F123,Retail,Brand website,100.0,43.02,Yes,synthetic,2026-01-15,,0.4302,True
+F123,Discounter,Discounter A,100.0,28.33,Yes,synthetic,2026-01-15,,0.2833,True
+F123,Discounter,Discounter B,100.0,29.2,Yes,synthetic,2026-01-15,,0.292,True
+F124,Retail,Brand website,100.0,45.9,Yes,synthetic,2026-01-15,,0.459,True
+F124,Discounter,Discounter A,100.0,34.59,Yes,synthetic,2026-01-15,,0.3459,True
+F124,Discounter,Discounter C,100.0,30.6,Yes,synthetic,2026-01-15,,0.306,True
+F125,Retail,Brand website,100.0,28.77,Yes,synthetic,2026-01-15,,0.2877,True
+F125,Discounter,Discounter B,100.0,18.27,Yes,synthetic,2026-01-15,,0.1827,True
+F125,Discounter,Discounter C,100.0,20.3,Yes,synthetic,2026-01-15,,0.203,True
+F126,Retail,Brand website,100.0,51.02,Yes,synthetic,2026-01-15,,0.5102,True
+F126,Discounter,Discounter A,100.0,41.65,Yes,synthetic,2026-01-15,,0.4165,True
+F126,Discounter,Discounter C,100.0,43.76,No,synthetic,2026-01-15,,0.4376,True
+F127,Retail,Brand website,100.0,54.95,Yes,synthetic,2026-01-15,,0.5495,True
+F127,Discounter,Discounter A,100.0,44.51,Yes,synthetic,2026-01-15,,0.4451,True
+F127,Discounter,Discounter B,100.0,46.69,Yes,synthetic,2026-01-15,,0.4669,True
+F128,Retail,Brand website,100.0,66.9,Yes,synthetic,2026-01-15,,0.669,True
+F128,Discounter,Discounter A,100.0,52.83,Yes,synthetic,2026-01-15,,0.5283,True
+F128,Discounter,Discounter B,100.0,49.85,Yes,synthetic,2026-01-15,,0.4985,True
+F128,Discounter,Discounter C,100.0,54.61,Yes,synthetic,2026-01-15,,0.5461,True
+F129,Retail,Brand website,100.0,49.4,Yes,synthetic,2026-01-15,,0.494,True
+F129,Discounter,Discounter A,100.0,40.29,Yes,synthetic,2026-01-15,,0.4029,True
+F129,Discounter,Discounter B,100.0,45.91,Yes,synthetic,2026-01-15,,0.4591,True
+F129,Discounter,Discounter C,100.0,39.43,Yes,synthetic,2026-01-15,,0.3943,True
+F130,Retail,Brand website,100.0,68.87,Yes,synthetic,2026-01-15,,0.6887,True
+F130,Authorized seller,Authorized Store,100.0,65.43,Yes,synthetic,2026-01-15,,0.6543,True
+F131,Retail,Brand website,100.0,33.26,Yes,synthetic,2026-01-15,,0.3326,True
+F131,Discounter,Discounter A,100.0,27.59,Yes,synthetic,2026-01-15,,0.2759,True
+F131,Discounter,Discounter C,100.0,29.89,Yes,synthetic,2026-01-15,,0.2989,True
+F132,Retail,Brand website,100.0,24.54,Yes,synthetic,2026-01-15,,0.2454,True
+F132,Discounter,Discounter A,100.0,17.92,Yes,synthetic,2026-01-15,,0.1792,True
+F132,Discounter,Discounter B,100.0,19.13,Yes,synthetic,2026-01-15,,0.1913,True
+F132,Discounter,Discounter C,100.0,19.36,Yes,synthetic,2026-01-15,,0.1936,True
+F133,Retail,Brand website,100.0,25.55,Yes,synthetic,2026-01-15,,0.2555,True
+F133,Discounter,Discounter A,100.0,20.53,Yes,synthetic,2026-01-15,,0.2053,True
+F133,Discounter,Discounter B,100.0,19.85,Yes,synthetic,2026-01-15,,0.1985,True
+F133,Discounter,Discounter C,100.0,21.98,Yes,synthetic,2026-01-15,,0.2198,True
+F134,Retail,Brand website,100.0,16.43,Yes,synthetic,2026-01-15,,0.1643,True
+F134,Discounter,Discounter B,100.0,12.75,No,synthetic,2026-01-15,,0.1275,True
+F134,Authorized seller,Authorized Store,100.0,15.61,Yes,synthetic,2026-01-15,,0.1561,True
+F135,Retail,Brand website,50.0,19.74,Yes,synthetic,2026-01-15,,0.3948,True
+F135,Discounter,Discounter A,50.0,15.24,Yes,synthetic,2026-01-15,,0.3048,True
+F135,Discounter,Discounter B,50.0,14.96,Yes,synthetic,2026-01-15,,0.2992,True
+F135,Discounter,Discounter C,50.0,14.73,Yes,synthetic,2026-01-15,,0.2946,True
+F136,Retail,Brand website,100.0,23.4,Yes,synthetic,2026-01-15,,0.234,True
+F136,Discounter,Discounter B,100.0,17.84,Yes,synthetic,2026-01-15,,0.1784,True
+F136,Discounter,Discounter C,100.0,17.61,Yes,synthetic,2026-01-15,,0.1761,True
+F137,Retail,Brand website,50.0,19.81,Yes,synthetic,2026-01-15,,0.3962,True
+F137,Discounter,Discounter A,50.0,14.6,Yes,synthetic,2026-01-15,,0.292,True
+F137,Discounter,Discounter B,50.0,14.31,Yes,synthetic,2026-01-15,,0.2862,True
+F137,Discounter,Discounter C,50.0,13.75,Yes,synthetic,2026-01-15,,0.275,True
+F138,Retail,Brand website,100.0,42.52,Yes,synthetic,2026-01-15,,0.4252,True
+F138,Discounter,Discounter A,100.0,30.33,Yes,synthetic,2026-01-15,,0.3033,True
+F138,Discounter,Discounter B,100.0,28.35,Yes,synthetic,2026-01-15,,0.2835,True
+F138,Discounter,Discounter C,100.0,30.79,Yes,synthetic,2026-01-15,,0.3079,True
+F139,Retail,Brand website,100.0,46.17,Yes,synthetic,2026-01-15,,0.4617,True
+F139,Discounter,Discounter A,100.0,35.17,Yes,synthetic,2026-01-15,,0.3517,True
+F139,Discounter,Discounter C,100.0,35.84,No,synthetic,2026-01-15,,0.3584,True
+F140,Retail,Brand website,100.0,41.57,Yes,synthetic,2026-01-15,,0.4157,True
+F140,Discounter,Discounter A,100.0,26.21,Yes,synthetic,2026-01-15,,0.2621,True
+F140,Discounter,Discounter B,100.0,28.47,Yes,synthetic,2026-01-15,,0.2847,True
+F140,Discounter,Discounter C,100.0,27.96,Yes,synthetic,2026-01-15,,0.2796,True
+F141,Retail,Brand website,50.0,26.76,Yes,synthetic,2026-01-15,,0.5352,True
+F141,Discounter,Discounter A,50.0,21.92,Yes,synthetic,2026-01-15,,0.4384,True
+F141,Discounter,Discounter B,50.0,22.4,Yes,synthetic,2026-01-15,,0.448,True
+F141,Discounter,Discounter C,50.0,24.66,Yes,synthetic,2026-01-15,,0.4932,True
+F142,Retail,Brand website,75.0,56.28,Yes,synthetic,2026-01-15,,0.7504,True
+F142,Discounter,Discounter B,75.0,45.52,Yes,synthetic,2026-01-15,,0.6069,True
+F142,Discounter,Discounter C,75.0,46.02,No,synthetic,2026-01-15,,0.6136,True
+F143,Retail,Brand website,100.0,57.85,Yes,synthetic,2026-01-15,,0.5785,True
+F143,Discounter,Discounter A,100.0,47.84,No,synthetic,2026-01-15,,0.4784,True
+F143,Discounter,Discounter B,100.0,47.59,Yes,synthetic,2026-01-15,,0.4759,True
+F144,Retail,Brand website,100.0,54.35,Yes,synthetic,2026-01-15,,0.5435,True
+F144,Discounter,Discounter A,100.0,47.16,Yes,synthetic,2026-01-15,,0.4716,True
+F144,Discounter,Discounter B,100.0,46.08,Yes,synthetic,2026-01-15,,0.4608,True
+F144,Discounter,Discounter C,100.0,49.29,Yes,synthetic,2026-01-15,,0.4929,True
+F145,Retail,Brand website,100.0,79.89,Yes,synthetic,2026-01-15,,0.7989,True
+F145,Discounter,Discounter A,100.0,73.52,Yes,synthetic,2026-01-15,,0.7352,True
+F145,Discounter,Discounter B,100.0,62.19,Yes,synthetic,2026-01-15,,0.6219,True
+F146,Retail,Brand website,75.0,27.11,Yes,synthetic,2026-01-15,,0.3615,True
+F146,Discounter,Discounter B,75.0,20.74,Yes,synthetic,2026-01-15,,0.2765,True
+F146,Discounter,Discounter C,75.0,19.12,Yes,synthetic,2026-01-15,,0.2549,True
+F147,Retail,Brand website,75.0,47.29,Yes,synthetic,2026-01-15,,0.6305,True
+F147,Discounter,Discounter A,75.0,34.86,Yes,synthetic,2026-01-15,,0.4648,True
+F147,Discounter,Discounter C,75.0,36.34,Yes,synthetic,2026-01-15,,0.4845,True
+F148,Retail,Brand website,100.0,75.3,Yes,synthetic,2026-01-15,,0.753,True
+F148,Discounter,Discounter A,100.0,51.47,Yes,synthetic,2026-01-15,,0.5147,True
+F148,Discounter,Discounter B,100.0,51.5,Yes,synthetic,2026-01-15,,0.515,True
+F148,Discounter,Discounter C,100.0,52.6,Yes,synthetic,2026-01-15,,0.526,True
+F149,Retail,Brand website,100.0,47.88,Yes,synthetic,2026-01-15,,0.4788,True
+F149,Discounter,Discounter A,100.0,36.83,Yes,synthetic,2026-01-15,,0.3683,True
+F149,Discounter,Discounter B,100.0,37.22,Yes,synthetic,2026-01-15,,0.3722,True
+F149,Discounter,Discounter C,100.0,31.77,No,synthetic,2026-01-15,,0.3177,True
+F150,Retail,Brand website,100.0,43.47,Yes,synthetic,2026-01-15,,0.4347,True
+F150,Discounter,Discounter A,100.0,31.85,Yes,synthetic,2026-01-15,,0.3185,True
+F150,Discounter,Discounter B,100.0,30.79,Yes,synthetic,2026-01-15,,0.3079,True
+F150,Discounter,Discounter C,100.0,30.42,Yes,synthetic,2026-01-15,,0.3042,True
+F151,Retail,Dupe house website,100.0,55.52,Yes,synthetic,2026-01-15,,0.5552,True
+F152,Retail,Dupe house website,100.0,32.42,Yes,synthetic,2026-01-15,,0.3242,True
+F153,Retail,Dupe house website,100.0,46.99,Yes,synthetic,2026-01-15,,0.4699,True
+F154,Retail,Dupe house website,100.0,54.57,Yes,synthetic,2026-01-15,,0.5457,True
+F155,Retail,Dupe house website,100.0,31.37,Yes,synthetic,2026-01-15,,0.3137,True
+F156,Retail,Dupe house website,100.0,42.62,Yes,synthetic,2026-01-15,,0.4262,True
+F157,Retail,Dupe house website,100.0,50.03,Yes,synthetic,2026-01-15,,0.5003,True
+F158,Retail,Dupe house website,100.0,40.38,Yes,synthetic,2026-01-15,,0.4038,True
+F159,Retail,Dupe house website,100.0,74.47,Yes,synthetic,2026-01-15,,0.7447,True
+F160,Retail,Dupe house website,100.0,40.18,Yes,synthetic,2026-01-15,,0.4018,True
+F161,Retail,Dupe house website,100.0,46.19,Yes,synthetic,2026-01-15,,0.4619,True
+F162,Retail,Dupe house website,100.0,44.96,Yes,synthetic,2026-01-15,,0.4496,True
+F163,Retail,Dupe house website,100.0,36.31,Yes,synthetic,2026-01-15,,0.3631,True
+F164,Retail,Dupe house website,100.0,42.41,Yes,synthetic,2026-01-15,,0.4241,True
+F165,Retail,Dupe house website,100.0,31.87,Yes,synthetic,2026-01-15,,0.3187,True
+F166,Retail,Dupe house website,100.0,63.79,Yes,synthetic,2026-01-15,,0.6379,True
+F167,Retail,Dupe house website,100.0,43.24,Yes,synthetic,2026-01-15,,0.4324,True
+F168,Retail,Dupe house website,100.0,28.68,Yes,synthetic,2026-01-15,,0.2868,True
+F169,Retail,Dupe house website,100.0,60.41,Yes,synthetic,2026-01-15,,0.6041,True
+F170,Retail,Dupe house website,100.0,57.72,Yes,synthetic,2026-01-15,,0.5772,True
+F171,Retail,Dupe house website,100.0,35.47,Yes,synthetic,2026-01-15,,0.3547,True
+F172,Retail,Dupe house website,100.0,48.49,Yes,synthetic,2026-01-15,,0.4849,True
+F173,Retail,Dupe house website,100.0,60.46,Yes,synthetic,2026-01-15,,0.6046,True
+F174,Retail,Dupe house website,100.0,50.19,Yes,synthetic,2026-01-15,,0.5019,True
+F175,Retail,Dupe house website,100.0,43.67,Yes,synthetic,2026-01-15,,0.4367,True
+F176,Retail,Dupe house website,100.0,36.08,Yes,synthetic,2026-01-15,,0.3608,True
+F177,Retail,Dupe house website,100.0,57.05,Yes,synthetic,2026-01-15,,0.5705,True
+F178,Retail,Dupe house website,100.0,31.42,Yes,synthetic,2026-01-15,,0.3142,True
+F179,Retail,Dupe house website,100.0,51.56,Yes,synthetic,2026-01-15,,0.5156,True
+F180,Retail,Dupe house website,100.0,81.92,Yes,synthetic,2026-01-15,,0.8192,True
+F181,Retail,Dupe house website,100.0,57.66,Yes,synthetic,2026-01-15,,0.5766,True
+F182,Retail,Dupe house website,100.0,60.01,Yes,synthetic,2026-01-15,,0.6001,True
+F183,Retail,Dupe house website,100.0,48.7,Yes,synthetic,2026-01-15,,0.487,True
+F184,Retail,Dupe house website,100.0,32.81,Yes,synthetic,2026-01-15,,0.3281,True
+F185,Retail,Dupe house website,100.0,36.85,Yes,synthetic,2026-01-15,,0.3685,True
+F186,Retail,Dupe house website,100.0,40.11,Yes,synthetic,2026-01-15,,0.4011,True
